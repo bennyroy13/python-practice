@@ -150,10 +150,11 @@ adjective2 = input("Enter an adjective (description): ")
 verb1 = input("Enter a verb ending with 'ing' ")
 adjective3 = input("Enter an adjective (description): ")
 
-
-print(f"Today I want to a {adjective1} zoo.")
-print(f"In an exhibit, I saw a {noun1} ")
-print(f"{noun1} was {adjective2} and {verb1}")
+print(f"Today I went to play {adjective1} game.")
+print(f"It was a crowded place, where I saw a {noun1} ")
+print(f"{noun1} was having {adjective2} and {verb1}")
 print(f"i was {adjective3}!")
+
+
 
 
